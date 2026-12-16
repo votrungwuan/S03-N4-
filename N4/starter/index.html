@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng tập nhạc Nốt Trầm</title>
+  </head>
+  <body>
+    <header>
+      <p>Phòng tập nhạc Nốt Trầm</p>
+    </header>
+    <nav>
+      <p>Phòng tập nhạc Nốt Trầm</p>
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="#dat-lich">Đặt lịch tập</a></li>
+        <li><a href="#gio-mo-cua">Giờ mở cửa</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1 id="dat-lich">Đặt lịch tập</h1>
+      <p>Mỗi ca tập dài 2 giờ. Ban nhạc đến muộn quá 15 phút thì ca được nhường cho nhóm khác.</p>
+      <form action="/dat-lich-tap" method="post">
+        <p>
+          <label for="ho-ten">Họ tên người đặt</label>
+          <input id="ho-ten" name="ho_ten" type="text" required>
+        </p>
+        <p>
+          <label for="so-dien-thoai">Số điện thoại</label>
+          <input id="so-dien-thoai" name="so_dien_thoai" type="tel" pattern="0[0-9]{9}" required>
+        </p>
+        <p>
+          <label for="ngay-tap">Ngày tập</label>
+          <input id="ngay-tap" name="ngay_tap" type="date" required>
+        </p>
+        <p>
+          <label for="ca-tap">Ca tập</label>
+          <select id="ca-tap" name="ca_tap">
+            <option value="ca_sang">8 giờ đến 10 giờ</option>
+            <option value="ca_chieu">14 giờ đến 16 giờ</option>
+            <option value="ca_toi">19 giờ đến 21 giờ</option>
+          </select>
+        </p>
+        <p>
+          <label for="so-nguoi">Số người</label>
+          <input id="so-nguoi" name="so_nguoi" type="number" min="1" max="6" value="1" required>
+        </p>
+        <fieldset>
+          <legend>Cần mượn</legend>
+          <input id="dan-phim" name="can_muon" type="checkbox" value="dan_phim">
+          <label for="dan-phim">Đàn phím</label>
+          <input id="bo-trong" name="can_muon" type="checkbox" value="bo_trong">
+          <label for="bo-trong">Bộ trống</label>
+        </fieldset>
+        <p>
+          <button type="submit">Gửi đặt lịch</button>
+          <button type="reset">Nhập lại</button>
+        </p>
+      </form>
+    </main>
+    <aside>
+      <h2>Nội quy phòng tập</h2>
+      <ul>
+        <li>Không mang đồ ăn vào phòng.</li>
+        <li>Tắt bộ khuếch đại trước khi rút dây.</li>
+        <li>Trả phòng đúng giờ cho nhóm sau.</li>
+      </ul>
+    </aside>
+    <footer>
+      <p id="gio-mo-cua">Phòng mở từ 8 giờ đến 21 giờ, trừ chiều Chủ nhật.</p>
+    </footer>
+  </body>
+</html>
